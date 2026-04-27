@@ -1,0 +1,14 @@
+# Node
+node_modules/
+.next/
+
+# Spring Boot
+target/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Env
+.env
